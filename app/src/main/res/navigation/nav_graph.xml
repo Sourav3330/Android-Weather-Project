@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/note_frag">
+
+    <fragment
+        android:id="@+id/note_frag"
+        android:name="com.example.notesfirebse.Fragment.NoteFragment"
+        android:label="note_frag" >
+        <action
+            android:id="@+id/action_note_frag_to_save_edit"
+            app:destination="@id/save_edit" />
+    </fragment>
+    <fragment
+        android:id="@+id/save_edit"
+        android:name="com.example.notesfirebse.Fragment.SaveEdit"
+        android:label="save_edit" >
+        <action
+            android:id="@+id/action_save_edit_to_note_frag"
+            app:destination="@id/note_frag" />
+    </fragment>
+</navigation>

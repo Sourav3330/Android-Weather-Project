@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/noteContentFragmentParent"
+    android:background="?attr/backgroundColor">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:id="@+id/toolbarFragmentNoteContent"
+        >
+        <com.google.android.material.textview.MaterialTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/last_edited"
+            android:layout_centerInParent="true"
+            android:ellipsize="end"
+            android:paddingStart="13dp"
+            android:paddingEnd="13dp"
+            android:paddingTop="5dp"
+            android:paddingBottom="5dp"
+            android:text="Edited On"
+            android:textAlignment="center"
+            android:textSize="12sp"
+            >
+
+
+        </com.google.android.material.textview.MaterialTextView>
+
+        <ImageView
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:id="@+id/save_note"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"
+            android:layout_marginEnd="15dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:padding="3dp"
+            android:src="@drawable/save_btn"
+            android:importantForAccessibility="no"
+
+            >
+
+        </ImageView>
+    </RelativeLayout>
+
+     <FrameLayout
+         android:layout_width="match_parent"
+         android:layout_height="match_parent"
+         android:layout_below="@+id/toolbarFragmentNoteContent"
+         android:layout_above="@id/bottom_bar"
+         >
+         <androidx.core.widget.NestedScrollView
+             android:layout_width="match_parent"
+             android:layout_height="match_parent"
+             android:id="@+id/ScrollView"
+             android:fillViewport="true">
+             <LinearLayout
+                 android:layout_width="match_parent"
+                 android:layout_height="match_parent"
+                 android:orientation="vertical"
+                 >
+                 <EditText
+                     android:layout_width="match_parent"
+                     android:layout_height="48dp"
+                     android:id="@+id/et_title"
+                     android:textSize="20sp"
+                     android:importantForAutofill="no"
+                     android:hint="Note Title"
+                     android:layout_marginStart="20dp"
+                     android:layout_marginTop="10dp"
+                     android:layout_marginEnd="20dp"
+                     android:layout_marginBottom="10dp"
+                     android:background="@null"
+
+
+                     >
+
+                 </EditText>
+
+                <com.yahiaangelo.markdownedittext.MarkdownEditText
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="22dp"
+                    android:layout_marginEnd="22dp"
+                    android:layout_marginBottom="10dp"
+                    android:background="@null"
+                    android:hint="Note discription"
+                    android:inputType="none"
+                    android:padding="10dp"
+                    android:importantForAutofill="no"
+                    android:textSize="16sp"
+                    android:id="@+id/et_noteContent"
+                    android:importantForAccessibility="no">
+
+                </com.yahiaangelo.markdownedittext.MarkdownEditText>
+
+             </LinearLayout>
+
+
+         </androidx.core.widget.NestedScrollView>
+         <com.google.android.material.floatingactionbutton.FloatingActionButton
+             android:layout_width="wrap_content"
+             android:layout_height="wrap_content"
+             android:id="@+id/fab_color_pic"
+             android:layout_gravity="bottom|end"
+             android:layout_margin="15dp"
+             android:src="@drawable/color_lens"
+             android:importantForAccessibility="no"
+             >
+
+         </com.google.android.material.floatingactionbutton.FloatingActionButton>
+
+
+     </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:id="@+id/bottom_bar">
+
+        <com.yahiaangelo.markdownedittext.MarkdownStylesBar
+            android:id="@+id/style_bar"
+            android:elevation="5dp"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:padding="0dp"
+            >
+
+        </com.yahiaangelo.markdownedittext.MarkdownStylesBar>
+    </LinearLayout>
+
+
+</RelativeLayout>
+</androidx.cardview.widget.CardView>
