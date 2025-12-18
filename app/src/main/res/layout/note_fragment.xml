@@ -4,6 +4,7 @@
     android:layout_height="match_parent"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
+    android:fitsSystemWindows="true"
     tools:context=".Fragment.NoteFragment">
 
     <com.google.android.material.appbar.AppBarLayout
@@ -12,16 +13,18 @@
         android:layout_height="wrap_content"
         app:layout_constraintTop_toTopOf="parent"
         app:liftOnScroll="true"
+
         >
 
         <com.google.android.material.appbar.MaterialToolbar
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="@android:color/transparent"
-            app:layout_scrollFlags="enterAlways">
+            >
 
             <androidx.constraintlayout.widget.ConstraintLayout
-                android:layout_width="match_parent"
+                android:layout_width="350dp"
+                android:layout_gravity="center_horizontal"
                 android:layout_height="wrap_content">
                 <com.google.android.material.textview.MaterialTextView
                     android:layout_width="0dp"
@@ -60,7 +63,7 @@
                     android:layout_width="25dp"
                     android:layout_height="25dp"
                     android:background="?attr/selectableItemBackgroundBorderless"
-                    android:src="@drawable/grid"
+                    android:src="@drawable/layout2"
                     app:layout_constraintBottom_toBottomOf="@id/app_title"
                     app:layout_constraintEnd_toStartOf="@id/note_user"
                     app:layout_constraintStart_toEndOf="@+id/app_title"
@@ -86,8 +89,8 @@
                         android:layout_weight="3"
                         android:imeOptions="actionSearch"
                         android:padding="5dp"
-                        android:drawableStart="@drawable/search_icon"
-                        android:hint="Search"
+                        android:drawableStart="@drawable/icons8_search__2_"
+                        android:hint="  Search"
                         android:paddingStart="18dp"
                         android:paddingEnd="18dp"
                         android:paddingTop="4dp"
@@ -98,6 +101,25 @@
                         >
 
                     </EditText>
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <ImageView
+                            android:id="@+id/no_data_icon"
+                            android:layout_width="130dp"
+                            android:layout_height="130dp"
+                            android:src="@drawable/no_data_ic"
+                            android:visibility="gone"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent">
+
+
+                        </ImageView>
+                    </androidx.constraintlayout.widget.ConstraintLayout>
 
                 </LinearLayout>
 
@@ -123,25 +145,6 @@
     </androidx.recyclerview.widget.RecyclerView>
 
 
-    <androidx.constraintlayout.widget.ConstraintLayout
-        android:layout_width="match_parent"
-        android:layout_height="match_parent">
-
-        <ImageView
-            android:id="@+id/no_data_icon"
-            android:layout_width="130dp"
-            android:layout_height="130dp"
-            android:src="@drawable/no_data_ic"
-            android:visibility="gone"
-            app:layout_constraintBottom_toBottomOf="parent"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toTopOf="parent">
-
-
-        </ImageView>
-    </androidx.constraintlayout.widget.ConstraintLayout>
-
     <LinearLayout
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -152,8 +155,8 @@
         android:clickable="true"
         android:clipToPadding="false"
         android:layout_margin="16dp"
-
         android:background="@drawable/addnotebackground"
+
         >
         <ImageView
             android:id="@+id/inner_fab"
@@ -161,7 +164,7 @@
             android:layout_height="56dp"
             android:layout_gravity="center_vertical"
             android:src="@drawable/add_note_btn"
-            android:elevation="0dp"
+            android:elevation="6dp"
             android:padding="10dp"
             >
 

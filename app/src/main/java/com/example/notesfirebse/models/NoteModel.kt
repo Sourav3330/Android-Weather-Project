@@ -9,7 +9,7 @@ data class NoteModel(
     var date : Long,
     var Color: Int
 ){
-  constructor():this(
+  constructor():this(  //secondary constructor
       "",
       "",
       "",
@@ -18,3 +18,9 @@ data class NoteModel(
   )
 
 }
+//Firebase, when it loads your data from the database, doesn’t know what those values are yet.
+//It first creates an empty object — then fills in the values one by one.
+//
+//So it needs a constructor like:
+//: this("", "", "", 0, 0) → means:
+//"Call the main constructor and pass empty/default values to it."

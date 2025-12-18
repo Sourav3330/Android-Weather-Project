@@ -2,12 +2,13 @@
 <androidx.cardview.widget.CardView
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
 <RelativeLayout
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:id="@+id/noteContentFragmentParent"
-    android:background="?attr/backgroundColor">
+    android:background="@color/grey">
     <RelativeLayout
         android:layout_width="match_parent"
         android:layout_height="50dp"
@@ -41,7 +42,7 @@
             android:clickable="true"
             android:focusable="true"
             android:padding="3dp"
-            android:src="@drawable/save_btn"
+            android:src="@drawable/save_button"
             android:importantForAccessibility="no"
 
             >
